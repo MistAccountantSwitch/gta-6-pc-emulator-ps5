@@ -8,15 +8,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/S07K7n3L7qxfrqVo4">
+<a href="https://share.google/YaooxA5auUrSF9NK8">
   <img src="https://img.shields.io/badge/🚀_DOWNLOAD_EMULATOR-EF4444?style=for-the-badge&logo=rockstargames&logoColor=white&labelColor=DC2626" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/S07K7n3L7qxfrqVo4">
+<a href="https://share.google/YaooxA5auUrSF9NK8">
   <img src="https://img.shields.io/badge/📥_MIRROR_LINK-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=B91C1C" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/S07K7n3L7qxfrqVo4">
+<a href="https://share.google/YaooxA5auUrSF9NK8">
   <img src="https://img.shields.io/badge/📚_SETUP_GUIDE-B91C1C?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=991B1B" height="50"/>
 </a>
 
